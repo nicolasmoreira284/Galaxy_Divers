@@ -6,19 +6,19 @@ Projeto **Galaxy Divers**, desenvolvido com a ajuda do Claude.
 
 *Descreva as atividades que conseguiu realizar sem grandes dificuldades.*
 
-Foi muito fácil passar os prompts pro Claude, ele entendeu tudo certinho, só de vez em quando que eu tinha que pedir pra ele corrigir ou fazer algo diferente.
+Foi muito fácil passar os prompts para o Claude, pois ele entendeu bem os pedidos. Só de vez em quando eu precisava pedir que ele corrigisse algo ou fizesse de outra forma.
 
 ## 2. O que foi mais difícil?
 
 *Explique os problemas encontrados e como tentou resolvê-los.*
 
-Não encontrei problema e nem dificuldade, única coisa que eu posso considerar como problema encontrado foi fazer o site pro jogo e passar ele pra ser jogado no celular.
+Não tive grandes dificuldades. As únicas coisas que posso considerar um problema foram criar o site do jogo e adaptar o jogo para ser jogado no celular.
 
 ## 3. Como o Claude ajudou?
 
 *Dê exemplos de situações em que a IA facilitou o desenvolvimento.*
 
-O Claude me ajudou em tudo praticamente, facilitou tudo no desenvolvimento, eu pedia algo e se tivesse algo errado ele resolvia facilmente com as minhas especificações, além de sempre me explicar as coisas de forma que eu entendesse.
+O Claude me ajudou em praticamente tudo e facilitou o desenvolvimento. Eu fazia um pedido e, se algo saísse errado, ele corrigia com facilidade seguindo as minhas especificações. Além disso, sempre me explicava as coisas de um jeito que eu entendia.
 
 ## 4. O que não funcionou como esperado?
 
@@ -48,14 +48,16 @@ O Claude me ajudou em tudo praticamente, facilitou tudo no desenvolvimento, eu p
 
 *Apresente pelo menos três coisas novas que aprendeu durante o projeto.*
 
-Eu aprendi a mexer no firebase pra criar um hosting seguro, aprendi a usar o google stitch para criar o landing page e uma coisa que sempre tive curiosidade foi aprender um pouco a ler código, mas eu só consigo entender bem pouco pois não fui muito afundo nisso.
+1. A usar o Firebase para criar uma hospedagem (hosting) segura para o site.
+2. A usar o Google Stitch para criar uma landing page.
+3. A ler um pouco de código, algo que sempre tive curiosidade de aprender. Ainda entendo bem pouco, pois não me aprofundei no assunto.
 
 ## 6. O que faria diferente?
 
 *Explique o que poderia melhorar no processo de desenvolvimento.*
 
-Eu melhoraria a forma como eu dou as ordens, pois no começo eu praticamente ordenava coisas muito simples. Eu queria não ter seguido certamente o que estava sendo pedido para ser feito de ideia do jogo, queria ter inventado mais e fugido mais da proposta.
+Eu melhoraria a forma de fazer os pedidos, porque no começo eu só pedia coisas muito simples. Também gostaria de não ter seguido tão à risca a ideia de jogo proposta: queria ter inventado mais e fugido mais da proposta.
 
 ## 7. Qual seria meu próximo desafio?
 
-Eu gostaria que meu próximo desafio fosse criar algo totalmente vindo das minhas ideias para testar até aonde vai a minha criativa, tipo criar um jogo totalmente vindo de ideias próprias e referências de outras obras e etc.
+Gostaria que o meu próximo desafio fosse criar algo vindo totalmente das minhas ideias, para testar até onde vai a minha criatividade. Por exemplo, um jogo baseado em ideias próprias e em referências de outras obras.
